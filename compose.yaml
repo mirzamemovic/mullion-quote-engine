@@ -33,7 +33,7 @@ services:
       start_period: 5s
 
   db:
-    image: postgres:18
+    image: postgres:19
     environment:
       POSTGRES_DB: quote_engine
       POSTGRES_USER: quote_engine
